@@ -1,0 +1,22 @@
+/* Calcualtion of total expenses  */
+
+#include<stdio.h>
+
+int main()
+{ 
+        int dis,qty;
+        float rate, total;
+        printf("\nEnter the Quantity and rate: ");
+        scanf("%d%f",&qty,&rate);
+        if(qty > 1000)
+        { 
+         dis = 10;
+        }
+        else
+        {
+	 dis =0;
+        }
+	total = (qty*rate) - (qty*rate*dis/100);
+        printf("\nTotal Expenses: %f",total);
+        return 0;
+}
